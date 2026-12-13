@@ -1,108 +1,43 @@
-<h1 align="center">Hi 👋! I'm Joothiswaran</h1>
-<h3 align="center">AI/ML Engineer building agentic AI systems · Coimbatore, India</h3>
+<h1 align="center">Joothiswaran Palanisamy</h1>
 
-<div align="center">
-<p>
-🌐 <a href="https://joothiswaran.in">Portfolio and demos: joothiswaran.in</a>
+<p align="center">
+  <b>AI/ML Engineer @ Dataclap</b> · I build LLM agents, RAG and eval pipelines, and I ship them with measured numbers.<br/>
+  Coimbatore, India · <a href="https://joothiswaran.in">joothiswaran.in</a> · <a href="https://www.linkedin.com/in/joothiswaran-palanisamy/">LinkedIn</a> · <a href="mailto:joothiswaranpalanisamy2005@gmail.com">Email</a>
 </p>
-<p>
-<img src="https://komarev.com/ghpvc/?username=joothis&style=for-the-badge&color=0e75b6" alt="Profile Views" />
-</p>
-</div>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+---
 
-### 🚀 About Me
+### What I work on
 
-```python
-class AIEngineer:
-    def __init__(self):
-        self.name = "Joothiswaran"
-        self.role = "AI/ML Engineer @ Dataclap"
-        self.location = "Coimbatore, India"
-        self.building = ["KubeTrace: MCP agents that find root causes in Kubernetes",
-                         "Rubricate: adaptive voice interviews with LLM scoring"]
-        self.skills = ["Agentic AI", "MCP", "RAG", "LLM Evaluation",
-                       "LangGraph", "FastAPI", "Docker", "Kubernetes"]
+Most AI demos stop at "it works on my prompt." I build the part that comes after: **agents that are safe to point at real systems, evals that block a bad release, and benchmarks that show where each approach wins and where it fails.** Every number below comes from a run you can reproduce from the repo.
 
-    def say_hi(self):
-        print("Thanks for visiting! Demos and write-ups at joothiswaran.in")
+### Selected work
 
-me = AIEngineer()
-me.say_hi()
-```
+| Project | What it is | Result |
+|---|---|---|
+| **[hybrid-ai-moderation](https://github.com/Joothis/hybrid-ai-moderation)** | Moderation pipeline that sends each comment Rules → ML → LLM, stopping at the cheapest layer that's confident | **~78% cheaper** than LLM-only at **2 ms median latency**; F1 matches or beats ML-only on all 3 use cases |
+| **[support-evals](https://github.com/Joothis/support-evals)** | LLM eval pipeline with a CI release gate: golden set, calibrated LLM judges, paired-bootstrap CIs, production 👎 → regression cases | Gate correctly **blocked both candidate prompts**, one on a statistically significant −23 pt drop and one on zero-tolerance safety regressions |
+| **[KubeTrace](https://github.com/Joothis/kubetrace)** | Read-only Kubernetes root-cause agent (MCP + LangGraph) with a 35-fault benchmark on kind | 14 allowlisted MCP tools, RBAC-enforced read-only access, prompt-injection scenarios; full benchmark run in progress |
+| **[Tamil-OCR-fine-tuned](https://github.com/Joothis/Tamil-OCR-fine-tuned)** | LoRA fine-tune of PaddleOCR-VL-0.9B, benchmarked against Tesseract, Surya and Gemini on real Tamil documents | Grapheme-level CER, failure-mode taxonomy, 300k-line synthetic data generator |
+| **[knowyourdiff](https://github.com/Joothis/knowyourdiff)** | 60-second comprehension checks for AI-written code before you commit | tree-sitter hunk ranking shipped; LLM judge + MCP server next |
+| **[RAG-Assistant](https://github.com/Joothis/RAG-Assistant)** | Enterprise RAG with role-based document access, citations and refusals, fully local | In active development (milestone 1 of 9) |
 
-### 🔧 What I build
+### How I build
 
-- **AI agents on real systems:** MCP tool layers, LangGraph agents, tool calling and multi-agent workflows
-- **RAG and evaluation:** retrieval pipelines, LLM-as-judge scoring, rubric-based evaluation and test suites
-- **Production plumbing:** FastAPI services, Docker, Kubernetes, CI with GitHub Actions
-- **Research:** hybrid recommendation systems (IRJET, Feb 2026)
+- **Measure before claiming.** Held-out test sets, confidence intervals, ablations, and a published limitations section.
+- **Safety is in the design, not the prompt.** RBAC, tool allowlists, redaction, budgets and audit logs on anything an agent can touch.
+- **Pick the cheapest model that works.** Routing, caching and local models first; hosted LLMs where they actually earn their cost.
+- **Production-shaped.** FastAPI, Docker, Kubernetes, OpenTelemetry tracing, GitHub Actions CI with tests, lint and type checks.
 
-### 🛠️ Tech Stack & Tools
+### Stack
 
-<div align="center">
-<table>
-<tr>
-<th width="25%"><h3 align="center">Languages</h3></th>
-<th width="25%"><h3 align="center">Frontend</h3></th>
-<th width="25%"><h3 align="center">Backend</h3></th>
-<th width="25%"><h3 align="center">Database</h3></th>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=python,ts,js" alt="Languages" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css" alt="Frontend" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,flask" alt="Backend" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" alt="Database" /></td>
-</tr>
-<tr>
-<th width="25%"><h3 align="center">AI/ML</h3></th>
-<th width="25%"><h3 align="center">DevOps</h3></th>
-<th width="25%"><h3 align="center">Cloud</h3></th>
-<th width="25%"><h3 align="center">Tools</h3></th>
-</tr>
-<tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=pytorch,tensorflow" alt="AI/ML" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions" alt="DevOps" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=aws,gcp" alt="Cloud" /></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=git,linux,vscode" alt="Tools" /></td>
-</tr>
-</table>
-</div>
+**Agents and LLMs:** MCP · LangGraph · tool calling · RAG · LLM-as-judge · Ollama · Anthropic API<br/>
+**ML:** PyTorch · scikit-learn · LoRA fine-tuning · PaddleOCR<br/>
+**Backend and infra:** Python · TypeScript · FastAPI · Postgres · Qdrant · Docker · Kubernetes · GitHub Actions · OpenTelemetry
 
-<!-- GitHub Stats -->
-<div align="center">
-<h2>📊 GitHub Stats</h2>
-<img src="https://github-readme-stats.vercel.app/api?username=joothis&show_icons=true&theme=radical&hide_border=true&count_private=true" width="32%" alt="Joothis's GitHub stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=joothis&theme=radical&hide_border=true" width="35%" alt="GitHub Streak" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=joothis&theme=radical&hide_border=true&layout=compact" width="28%" alt="Top Languages" />
+### Writing and research
 
-<!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=joothis&theme=radical&hide_border=true&height=300" width="95%" />
+- *Hybrid recommendation systems*, IRJET, Feb 2026
+- Write-ups on [dev.to/joothis](https://dev.to/joothis) · answers on [Stack Overflow](https://stackoverflow.com/users/31019849/joothiswaran-palanisamy)
 
-<!-- GitHub Trophies -->
-<img src="https://github-profile-trophy.vercel.app/?username=joothis&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" width="95%" />
-</div>
-<br clear="both">
-<img src="https://raw.githubusercontent.com/joothis/joothis/output/snake.svg" alt="Snake animation" />
-<!-- Connect With Me -->
-<div align="center">
-<h2>🤝 Connect With Me</h2>
-<p>
-<a href="mailto:joothiswaranpalanisamy2005@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" alt="Gmail" />
-</a>
-<a href="https://www.linkedin.com/in/joothiswaran-palanisamy/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://joothiswaran.in" target="_blank">
-<img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://stackoverflow.com/users/31019849/joothiswaran-palanisamy" target="_blank">
-<img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" />
-</a>
-<a href="https://dev.to/joothis" target="_blank">
-<img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" alt="Dev.to" />
-</a>
-</p>
-</div>
+<p align="center"><sub>Open to conversations about agent reliability, LLM evaluation, and AI infrastructure.</sub></p>
